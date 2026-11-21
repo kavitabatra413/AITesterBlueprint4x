@@ -12,7 +12,9 @@ class SignupTest(BaseTest):
 
 
 
-LoginTest().setup()
-LoginTest().run()
-SignupTest().setup()
-SignupTest().run()
+LoginTest().setup() #Setup from BaseTest
+LoginTest().run() #Running Login Test
+SignupTest().setup() #Setup from BaseTest
+SignupTest().run()#Running Signup Test
+
+#This LoginTest() → Creates an object of the LoginTest class.

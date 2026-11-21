@@ -10,8 +10,8 @@ class Father2:
 # MRO method resolution order
 class Child(Father2,Father1 ):
     def give_money(self):
-        print("Son")
-        self.money()
+        print("Son") #Son
+        self.money() #F2 Money as per MRO , Father2 is first in the order of inheritance
 
 
 c = Child()

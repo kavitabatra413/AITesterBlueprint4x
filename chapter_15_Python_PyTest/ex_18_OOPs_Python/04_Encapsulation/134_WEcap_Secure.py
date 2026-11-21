@@ -23,3 +23,14 @@ vwo_object_ref.login_confirm()
 print(vwo_object_ref.password)
 
 print(os.name)
+
+#It is picking the expected email and password from your .env file, using load_dotenv().
+#NOT directly from the input you enter.
+#.env file shud be as below:
+#USERNAME=test@gmail.com
+#PASSWORD=Test123
+#Enter the vwo login email abc
+#Enter the vwo login password abc
+#Login Failed
+#abc
+#nt

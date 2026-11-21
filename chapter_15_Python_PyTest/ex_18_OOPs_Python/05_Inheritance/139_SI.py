@@ -8,8 +8,8 @@ class BaseTest:
 # si -> classSon(classFather)
 class LoginTest(BaseTest):
     def run(self):
-        self.setUp()
-        print("Running TC")
+        self.setUp() #Base is setup!
+        print("Running TC")#Running TC
 
 
 t = LoginTest()

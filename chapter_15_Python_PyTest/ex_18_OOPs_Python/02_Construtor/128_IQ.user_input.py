@@ -16,3 +16,7 @@ class Person:
 
 amit = Person()
 amit.display_values()
+
+#new terminal
+#Let's take the user input, Please share the name,age,phone,occ
+#Name is  kavita Age is  49 Phone is 3141324 occupation IT

@@ -37,16 +37,12 @@ amit = Person()
 navita = Person()
 
 # Calling methods using objects
+
 geeta.talk()
-
 geeta.sleep("Geeta")
-
 geeta.sleep2("Geeta")
-
 geeta.walk()
-
 print(geeta.method_walk_return())
-
 function_outside()
 
 # run direct or python XXX.py

@@ -10,9 +10,9 @@ class BaseTest(TestSuite):
 
 class UITest(BaseTest):
     def run(self):
-        self.info()
-        self.setup()
-        print("Running Test Case")
+        self.info() #This is GF - Step 1
+        self.setup() #BaseTest - F - Step 2
+        print("Running Test Case") #Running Test Case
 
 
 test = UITest()

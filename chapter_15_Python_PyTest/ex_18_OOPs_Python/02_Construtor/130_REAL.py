@@ -10,5 +10,5 @@ class Baby:
 
 b = Baby("gugu")
 b2 = Baby("sema")
-b.printName()
-b2.printName()
+b.printName() #gugu
+b2.printName() #sema

@@ -8,10 +8,10 @@ class Home:
             print(self.__private_var)
             self.__wife()
 
-        def __wife(self):
+        def __wife(self): #private method
             print("Private Wife")
 
 
 object_ref = Home()
-# object_ref.__wife()
-# object_ref.__private_var
+object_ref.__wife() #AttributeError: 'Home' object has no attribute '__wife'
+object_ref.__private_var #AttributeError: 'Home' object has no attribute '__private_var'. Did you mean: '_Home__private_var'?

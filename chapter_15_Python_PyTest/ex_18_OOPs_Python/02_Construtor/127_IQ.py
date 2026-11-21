@@ -9,5 +9,5 @@ class Dog:
 chow_ref = Dog("bobby")
 mow_ref = Dog("ruks")
 
-chow_ref.printName()
-mow_ref.printName()
+chow_ref.printName() #bobby
+mow_ref.printName() #ruks

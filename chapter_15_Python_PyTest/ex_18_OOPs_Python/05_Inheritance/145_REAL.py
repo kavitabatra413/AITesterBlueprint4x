@@ -18,6 +18,10 @@ class SignupTest(BaseTest):
 
 t = LoginTest("chrome")
 t.run_test()
+#Launching chrome
+#Running login test...
 
 t = SignupTest("firefox")
 t.run_test()
+#Launching firefox
+#Running signup test...

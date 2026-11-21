@@ -21,9 +21,14 @@ class Dog:
 
 chow = Dog("chow","mastiff")
 chow.bark()
+#Param C
+#Barking! ->  chow
 
 desi = Dog("rancho","desi")
 desi.bark()
+#Param C
+#Barking! ->  rancho
 
 # This will not call the Default PARAM, we don't have defalt c
+#TypeError: Dog.__init__() missing 2 required positional arguments: 'nameGiven' and 'breedGiven'
 straydog = Dog()

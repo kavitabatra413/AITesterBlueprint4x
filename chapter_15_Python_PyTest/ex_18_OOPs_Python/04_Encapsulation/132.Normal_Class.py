@@ -17,6 +17,12 @@ class Car:
 
 lambo = Car("Lambo", "V6", "2023")
 lambo.start_engine()
+#Starting a car with the name Lambo
+#Starting a car with the make V6
+#Starting a car with the model 2023
 
 mg_hector = Car("Hector","1.5+ Turbo","2024")
 mg_hector.start_engine()
+#Starting a car with the name Hector
+#Starting a car with the make 1.5+ Turbo
+#Starting a car with the model 2024

@@ -17,7 +17,7 @@ class C(A, B):
         print("C method")
 
 obj = C()
-obj.base_method()
-obj.a_method()
-obj.b_method()
-obj.c_method()
+obj.base_method()#Base method
+obj.a_method()#A method
+obj.b_method()#B method
+obj.c_method()#C method

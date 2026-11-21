@@ -27,3 +27,8 @@ output_sub = object_ref.sub(a, b)
 output_mul = object_ref.mul(a, b)
 output_div = object_ref.div(a, b)
 print(output_sum, output_sub, output_mul, output_div)
+
+#Enter the value of a 10
+#Enter the value of b 20
+#DC
+#30.0 -10.0 200.0 0.5

@@ -9,9 +9,9 @@ class DBBase:
 
 class TestHybrid(APIBase, DBBase):
     def run(self):
-        self.api_auth()
-        self.db_connect()
-        print("Test Case Running.")
+        self.api_auth() #Authenticatin API
+        self.db_connect() #Connecting to the DB
+        print("Test Case Running.") #Test Case Running.
 
 tc1 = TestHybrid()
 tc1.run()

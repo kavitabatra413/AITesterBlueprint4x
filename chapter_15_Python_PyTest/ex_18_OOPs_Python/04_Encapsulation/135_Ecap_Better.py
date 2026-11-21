@@ -15,7 +15,12 @@ class Car:
             print(self.__private_baby)
 
 object_ref = Car()
-print(object_ref.public_pramod)
-print(object_ref.__private_baby)
-# object_ref.wife()
-# object_ref.mother()
+print(object_ref.public_pramod) #pramod
+print(object_ref.__private_baby) #AttributeError: 'Car' object has no attribute '__private_baby'
+print(object_ref._Car__private_baby) #123
+object_ref.wife() #demo123
+object_ref.mother() #demo123
+
+#Public,	self.name,	Accessible everywhere
+#Protected,	self._name,	Accessible, but intended for internal/subclass use
+#Private,	self.__name,	Name-mangled by Python
