@@ -18,7 +18,11 @@ class APITest(BaseTest):
         print("API test execution")
 
 
-# t = LoginTest()
-# t = APITest()
+t = LoginTest()
+t = APITest()
 t = BaseTest()
-t.run()
+t.run() #Base test execution
+
+
+# last one will be executed. If you want to execute the other class,
+# comment the last one and uncomment the other class.

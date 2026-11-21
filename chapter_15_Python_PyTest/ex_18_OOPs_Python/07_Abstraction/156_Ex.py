@@ -31,6 +31,10 @@ class TC1(Browser):
         self.readFromExcel()
         self.stopBrowser()
 
+#Starting
+#readFromExcel is ready
+#Stop
+
 
 
 

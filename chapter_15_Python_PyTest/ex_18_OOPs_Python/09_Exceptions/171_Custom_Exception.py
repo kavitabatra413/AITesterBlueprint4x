@@ -4,4 +4,4 @@ def vwo_login(user):
     return "Welcome Admin"
 
 # print(vwo_login("pramod"))
-print(vwo_login("admin"))
+print(vwo_login("admin")) #Welcome Admin

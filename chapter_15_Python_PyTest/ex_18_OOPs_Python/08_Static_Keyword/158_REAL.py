@@ -25,6 +25,13 @@ class TC2:
         print("Hi")
 
 tc1 = TC1()
-tc2 = TC1()
+tc2 = TC2()
 tc1.runTC()
 tc2.runTC()
+
+#Reading from Excel
+#Reading from MySQL
+#Hi
+#Reading from Excel
+#Reading from MySQL
+#Hi

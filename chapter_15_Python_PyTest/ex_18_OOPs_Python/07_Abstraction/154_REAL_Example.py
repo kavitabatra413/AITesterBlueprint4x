@@ -14,5 +14,5 @@ class ChromeBrowser(BrowserManger):
         print("We are starting the chrome")
 
 tc = ChromeBrowser()
-tc.start()
-tc.stop()
+tc.start() #We are starting the chrome
+tc.stop() #Stop command, common

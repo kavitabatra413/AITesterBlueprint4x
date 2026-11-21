@@ -9,3 +9,8 @@ except ZeroDivisionError:
     print("Div Error")
 finally:
     print("I will always execute!")
+
+#Enter num 10
+#Enter num 20
+#Div Error
+#I will always execute!

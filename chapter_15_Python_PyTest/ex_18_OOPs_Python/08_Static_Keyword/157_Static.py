@@ -2,6 +2,9 @@
 #. it will be same for all objects ref.
 # whatever is common b/w all objects ref
 # it become static
+# A static method does not require self as an argument.
+# No import is required for @staticmethod.
+# Python provides staticmethod as a built-in decorator.
 
 class AITB:
     statcousreName  = "AITB"
@@ -20,7 +23,7 @@ class AITB:
 s1 = AITB("Amit")
 s2 = AITB("Lucky")
 
-s1.display()
-s2.display()
+s1.display() #Hi, Amit Your Mentor is PrrammodDutta
+s2.display() #Hi, Lucky Your Mentor is PrrammodDutta
 
-AITB.display2()
+AITB.display2() #Static Method!

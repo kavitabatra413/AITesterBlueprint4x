@@ -7,3 +7,8 @@ except ValueError:
     print("Value Error")
 except ZeroDivisionError:
     print("Div Error")
+
+
+#Enter num 110
+#Enter num 2abcd
+#Value Error

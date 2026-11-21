@@ -10,4 +10,4 @@ def can_you_drink(age):
         print("You can drink!")
 
 # can_you_drink(17)
-can_you_drink(25)
+can_you_drink(25) #You can drink!
