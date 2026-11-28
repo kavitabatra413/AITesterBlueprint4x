@@ -1,0 +1,31 @@
+# ---------- LLM (any LiteLLM model string that CrewAI supports) ----------
+# OpenAI:     MODEL=gpt-4o            + OPENAI_API_KEY
+# Anthropic:  MODEL=anthropic/<model> + ANTHROPIC_API_KEY
+# Gemini:     MODEL=gemini/<model>    + GEMINI_API_KEY
+# Ollama:     MODEL=ollama/llama3.1   + (no key)
+
+MODEL=groq/openai/gpt-oss-20b
+GROQ_API_KEY=
+
+
+MODEL=gemini-4-argon
+OPENAI_API_KEY=
+ANTHROPIC_API_KEY=
+GEMINI_API_KEY=
+LLM_TEMPERATURE=0.2
+
+# ---------- Jira ----------
+JIRA_URL=https://your-domain.atlassian.net
+JIRA_USERNAME=
+JIRA_API_TOKEN=
+
+# ---------- Jira MCP server (primary path) ----------
+# Uses https://github.com/sooperset/mcp-atlassian over stdio.
+# Requires `uv` (https://docs.astral.sh/uv/) so that `uvx mcp-atlassian` works.
+JIRA_MCP_ENABLED=true
+JIRA_MCP_COMMAND=uvx
+JIRA_MCP_ARGS=mcp-atlassian
+JIRA_MCP_TIMEOUT=60
+
+# Where results are written
+OUTPUT_DIR=outputs
